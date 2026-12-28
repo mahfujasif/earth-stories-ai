@@ -1,0 +1,37 @@
+# Credentials and machine state
+.env
+.env.*
+!.env.example
+.aws/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Local production, model and database files
+/var/
+/media/
+/models/
+/exports/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.log
+*.onnx
+*.safetensors
+*.pt
+*.pth
+*.mp4
+*.wav
+*.mov
